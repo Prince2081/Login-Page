@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login — Beautiful UI</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <div class="background">
+      <div class="bg-shape s1"></div>
+      <div class="bg-shape s2"></div>
+      <div class="bg-shape s3"></div>
+    </div>
+
+    <main class="layout">
+      <section class="card">
+        <header class="card-header">
+          <h1>Welcome Back</h1>
+          <p class="lead">Sign in to continue to your account</p>
+        </header>
+
+        <form id="loginForm" class="form" novalidate>
+          <label class="field">
+            <span class="label-text">Email</span>
+            <input id="email" name="email" type="email" placeholder="you@company.com" required>
+            <span class="error" aria-live="polite"></span>
+          </label>
+
+          <label class="field">
+            <span class="label-text">Password</span>
+            <div class="password-wrap">
+              <input id="password" name="password" type="password" placeholder="••••••••" required minlength="6">
+              <button type="button" class="toggle" id="togglePwd" aria-label="Show password">Show</button>
+            </div>
+            <span class="error" aria-live="polite"></span>
+          </label>
+
+          <div class="row between">
+            <label class="checkbox"><input type="checkbox" id="remember"> Remember me</label>
+            <a class="link" href="#">Forgot?</a>
+          </div>
+
+          <button class="btn primary" type="submit">Sign In</button>
+
+          <div class="divider"><span>or continue with</span></div>
+
+          <div class="socials">
+            <button type="button" class="btn social">Google</button>
+            <button type="button" class="btn social">GitHub</button>
+          </div>
+        </form>
+
+        <footer class="card-foot">
+          <p>Don't have an account? <a href="#">Create one</a></p>
+        </footer>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
